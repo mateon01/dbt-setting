@@ -1,0 +1,46 @@
+{
+    "path_count": 178,
+    "parsed_path_count": 2,
+    "static_analysis_path_count": 2,
+    "static_analysis_parsed_path_count": 1,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.03190616800202406,
+    "load_macros_elapsed": 0.001124718000937719,
+    "parse_project_elapsed": 0.27947793700150214,
+    "patch_sources_elapsed": 3.879299765685573e-05,
+    "process_manifest_elapsed": 0.001116702002036618,
+    "load_all_elapsed": 0.6076406800020777,
+    "projects": [
+        {
+            "project_name": "demo_project",
+            "elapsed": 0.2793414150000899,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 0.27932369300106075,
+                    "parsed_path_count": 2
+                }
+            ],
+            "parsed_path_count": 2
+        },
+        {
+            "project_name": "dbt_redshift",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt_postgres",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0,
+            "parsers": [],
+            "parsed_path_count": 0
+        }
+    ]
+}

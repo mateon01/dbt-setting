@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: ext_s3
+    tables:
+      - name: category
+      - name: date
+      - name: event
+      - name: listing
+      - name: users
+      - name: venue
+  - name: transformed_kinesis
+    tables:
+      - name: web_sales
+  - name: ext_mysql
+    tables:
+      - name: store_sales
